@@ -22,24 +22,24 @@
 
 ➜ GabrielTecuceanu git:(main) ✗ cat stats.txt
 
-  Stars       ████░░░░░░  76
-  Commits     ██████████  782  (this year) / 1580  (total)
+  Stars       ████░░░░░░  77
+  Commits     ██████████  785  (this year) / 1583  (total)
   PRs         █████░░░░░  53
   Issues      ███░░░░░░░  15
   Followers   █░░░░░░░░░  5
   Rank        B+
 
-  Streak      ░░░░░░░░░░  0 days
+  Streak      ░░░░░░░░░░  1 days
   Max Streak  ████░░░░░░  13 days
 
 ➜ GabrielTecuceanu git:(main) ✗ cat languages.txt
 
-  Rust         ███░░░░░░░  30.8%
-  Python       ██░░░░░░░░  21.6%
-  Svelte       ██░░░░░░░░  16.2%
-  Java         █░░░░░░░░░  8.6%
-  Go           █░░░░░░░░░  5.1%
-  C            ░░░░░░░░░░  4.5%
+  Rust         ███░░░░░░░  30.1%
+  Python       ██░░░░░░░░  23.3%
+  Svelte       ██░░░░░░░░  15.8%
+  Java         █░░░░░░░░░  8.4%
+  Go           ░░░░░░░░░░  4.9%
+  C            ░░░░░░░░░░  4.4%
 
 ➜ GabrielTecuceanu git:(main) ✗ systemctl sleep
 ```
