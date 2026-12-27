@@ -22,14 +22,14 @@
 
 ➜ GabrielTecuceanu git:(main) ✗ cat stats.txt
 
-  Stars       ████░░░░░░  77
+  Stars       ████░░░░░░  76
   Commits     ██████████  794  (this year) / 1596  (total)
   PRs         █████░░░░░  53
   Issues      ███░░░░░░░  15
   Followers   █░░░░░░░░░  5
   Rank        B+
 
-  Streak      █░░░░░░░░░  4 days
+  Streak      ░░░░░░░░░░  0 days
   Max Streak  ████░░░░░░  13 days
 
 ➜ GabrielTecuceanu git:(main) ✗ cat languages.txt
